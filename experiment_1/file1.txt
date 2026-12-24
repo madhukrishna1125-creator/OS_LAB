@@ -14,7 +14,8 @@ Types of Computer Networks
 4. WAN (Wide Area Network): Covers large geographical areas, such as countries and continents.
 Advantages of Computer Networking
 - Easy sharing of files and information.
-- Sharing hardware resources.
+- Sharing hardware
+ resources.
 - Fast communication.
 - Saves time and cost.
 - Provides internet access.
